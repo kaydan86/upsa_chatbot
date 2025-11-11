@@ -8,7 +8,7 @@ plugins {
 android {
     namespace = "com.example.upsa_chatbot"
     compileSdk = flutter.compileSdkVersion
-    ndkVersion = flutter.ndkVersion
+    // ndkVersion = flutter.ndkVersion
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
@@ -20,7 +20,7 @@ android {
     }
 
     defaultConfig {
-        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
+        // TODO: Specify your own unique Application ID (https://com.kaydan.upsa_chatbot/studio/build/application-id.html).
         applicationId = "com.example.upsa_chatbot"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
@@ -42,3 +42,6 @@ android {
 flutter {
     source = "../.."
 }
+
+// ... other lines at the bottom
+apply(plugin = "com.google.gms.google-services")

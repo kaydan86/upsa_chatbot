@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "12797149149",
+    "project_id": "upsa-chatbot-project",
+    "storage_bucket": "upsa-chatbot-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:12797149149:android:2dcfb6ec0fcb84f93f8034",
+        "android_client_info": {
+          "package_name": "com.example.upsa_chatbot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAvukAFEppdpDn3X6NmnKXssHBZZK43Po"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
